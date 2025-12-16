@@ -1,0 +1,27 @@
+{
+    "name": "Robot2",
+    "description": "",
+    "dependencies": {
+        "core": "*",
+        "radio": "*",
+        "microphone": "*",
+        "dfplayermini": "github:51bit/dfplayermini#v0.1.6",
+        "SSD1306_OLED": "github:tinkertanker/pxt-oled-ssd1306#v2.0.18"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "8.0.18",
+        "targetId": "microbit"
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "blocksprj"
+}

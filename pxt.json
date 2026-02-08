@@ -6,7 +6,8 @@
         "radio": "*",
         "microphone": "*",
         "dfplayermini": "github:51bit/dfplayermini#v0.1.6",
-        "SSD1306_OLED": "github:tinkertanker/pxt-oled-ssd1306#v2.0.18"
+        "SSD1306_OLED": "github:tinkertanker/pxt-oled-ssd1306#v2.0.18",
+        "states": "github:hovavo/pxt-states#v2.1.0"
     },
     "files": [
         "main.blocks",
